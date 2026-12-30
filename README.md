@@ -34,8 +34,7 @@ Product engineer at Flouci on the Banking squad, in Sousse, Tunisia. Six years i
 ## Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=firemanx07&theme=dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firemanx07&theme=dark&hide_border=true&layout=compact" />
+  <img src="https://www.githubstats.tech/api/card?username=firemanx07&theme=tokyonight&size=medium&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_age=1" />
 </p>
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=firemanx07&theme=github-dark&hide_border=true&area=true)
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=firemanx07&theme=tokyo-night&hide_border=true&area=true)
